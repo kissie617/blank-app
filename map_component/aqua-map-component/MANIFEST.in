@@ -1,0 +1,2 @@
+recursive-include aqua_map_component/frontend/build *
+include pyproject.toml
